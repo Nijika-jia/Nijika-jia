@@ -1,13 +1,3 @@
-<div align="center">
-  <a href="https://nijikajia.top" title="浮游手记 · 橘雪莉与远野汉娜">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./banner-night.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./banner-daylight.svg" />
-      <img alt="浮游手记 · Nijika-jia" src="./banner-daylight.svg" width="100%" />
-    </picture>
-  </a>
-</div>
-
 ## 🦌Hi~ I'm Nijikajia
 
 ### connect me
@@ -84,3 +74,15 @@
 </div>
 
 <img src="./profile-3d-contrib/profile-green-animate.svg" width="800" alt="3D Contribution Chart" />
+
+<br />
+
+<div align="center">
+  <a href="https://nijikajia.top" title="浮游手记 · 橘雪莉与远野汉娜">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./banner-night.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./banner-daylight.svg" />
+      <img alt="浮游手记 · 橘雪莉与远野汉娜" src="./banner-daylight.svg" width="100%" />
+    </picture>
+  </a>
+</div>
