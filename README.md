@@ -1,3 +1,13 @@
+<div align="center">
+  <a href="https://nijikajia.top" title="浮游手记 · 橘雪莉与远野汉娜">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./banner-night.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./banner-daylight.svg" />
+      <img alt="浮游手记 · Nijika-jia" src="./banner-daylight.svg" width="100%" />
+    </picture>
+  </a>
+</div>
+
 ## 🦌Hi~ I'm Nijikajia
 
 ### connect me
