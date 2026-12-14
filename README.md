@@ -86,7 +86,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./banner-night.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./banner-daylight.svg" />
-    <img alt="浮游手记 · nijikajia.top" src="./banner-daylight.svg" width="100%" />
+    <img alt="浮游手记 · nijikajia.cv" src="./banner-daylight.svg" width="100%" />
   </picture>
 </a>
 
