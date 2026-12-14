@@ -82,7 +82,7 @@
   </picture>
 </p>
 
-<a href="https://nijikajia.top" title="浮游手记 · nijikajia.top">
+<a href="https://nijikajia.cv" title="浮游手记 · nijikajia.cv">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./banner-night.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./banner-daylight.svg" />
