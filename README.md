@@ -5,7 +5,7 @@
 <p>Backend · AI · Pixel Art — 写点代码，搭个湖畔小站。</p>
 
 <p>
-  <a href="https://nijikajia.top" target="_blank">
+  <a href="https://nijikajia.cv" target="_blank">
     <img src="https://img.shields.io/badge/Blog-%E6%B5%AE%E6%B8%B8%E6%89%8B%E8%AE%B0-355396?style=for-the-badge&logo=bookstack&logoColor=white" alt="Blog" />
   </a>
   <a href="mailto:xsj20040824@gmail.com">
